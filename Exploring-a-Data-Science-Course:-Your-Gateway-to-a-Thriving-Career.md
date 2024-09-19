@@ -2,7 +2,7 @@
 In today’s data-driven world, understanding data is more important than ever. If you're interested in pursuing a data science course, here’s what you need to know!
 
 # **What is Data Science?**
-Data science involves collecting, analyzing, and interpreting large amounts of data to help organizations make informed decisions. It uses techniques from statistics, machine learning, and data visualization to uncover patterns and trends.
+[Data science](https://www.ficusoft.in/data-science-course-in-chennai/) involves collecting, analyzing, and interpreting large amounts of data to help organizations make informed decisions. It uses techniques from statistics, machine learning, and data visualization to uncover patterns and trends.
 
 # **Why Take a Data Science Course?**
 ## **High Demand:** Companies are looking for skilled data scientists to help them make data-driven decisions. This field is growing rapidly, leading to numerous job opportunities.
